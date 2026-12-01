@@ -58,8 +58,8 @@ toolbar without recreating the view or discarding draft input. Supply the
 
 Element tree, picking, box model and computed typography belong to MyGo's own
 inspector. Set `Page.DevTools` to `mygo.DevToolsEnabled`; F12 toggles it, and a
-host menu can use `mygo.RoleToggleDevTools`. MyGo 0.5.5 does not expose its
-layout tree as a public API, so this package does not traverse it.
+host menu can use `mygo.RoleToggleDevTools`. This package uses the public
+view API to draw layout guides.
 
 Builds with the `mygo_noinspector` tag exclude MyGo's inspector.
 `InspectorAvailable()` reports this; bounds, grid and ruler keep working.
